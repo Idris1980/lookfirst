@@ -2,7 +2,7 @@
   "name": "lookfirst",
   "displayName": "LookFirst: See What Code Does Before You Run It",
   "description": "Security review of Azure, AWS and AI-written code before you run it. Reads Terraform, Bicep, ARM, CloudFormation, Azure CLI, AWS CLI, PowerShell, Bash, Docker and Kubernetes without running them, and shows what would be built, how it connects and the risks in plain English, such as open ports and keys in plain text. Nothing leaves your computer unless you ask the AI to explain a problem, and then you see exactly what is sent.",
-  "version": "0.22.2",
+  "version": "0.22.3",
   "publisher": "idris1980",
   "license": "MIT",
   "preview": true,
